@@ -57,7 +57,6 @@
     .cta-block { margin: 24px 0 28px; font-family: Arial, Helvetica, sans-serif; text-align: center; }
     .cta {
       display: flex;
-      font-variant-emoji: text;
       width: 100%;
       min-height: 60px;
       align-items: center;
@@ -73,6 +72,7 @@
     }
     .cta:hover, .cta:focus-visible { background: var(--cta-hover); }
     .cta:focus-visible { outline: 3px solid #111; outline-offset: 3px; }
+    .cta::after { content: ""; width: 0; height: 0; flex: none; margin-left: 8px; border-top: 7px solid transparent; border-bottom: 7px solid transparent; border-left: 11px solid currentColor; }
     .cta-final { min-height: 68px; font-size: 21px; }
     .cta-note { margin: 10px 0 0; color: #595959; font: 14px/1.5 Arial, Helvetica, sans-serif; }
     .discovery-list { margin: 0 0 18px; padding-left: 1.25em; }
@@ -134,7 +134,7 @@
       <p>It’s the sense that allows you to smell a scent from your childhood and instantly be transported back in time. If your brain’s "search engine" is blocked by this specific sense, no amount of mental arithmetic will bring your memories back.</p>
 
       <div class="cta-block">
-        <a class="cta" id="presell_cta_middle" data-cta-id="presell_cta_middle" href="#" aria-label="WATCH THE VIDEO NOW">WATCH THE VIDEO NOW ▶︎</a>
+        <a class="cta" id="presell_cta_middle" data-cta-id="presell_cta_middle" href="#" aria-label="WATCH THE VIDEO NOW ▶">WATCH THE VIDEO NOW</a>
         <p class="cta-note">See which sense is key to unlocking your memory.</p>
       </div>
 
@@ -163,7 +163,7 @@
       </ul>
 
       <div class="cta-block">
-        <a class="cta cta-final" id="presell_cta_bottom" data-cta-id="presell_cta_bottom" href="#" aria-label="WATCH THE VIDEO NOW">WATCH THE VIDEO NOW ▶︎</a>
+        <a class="cta cta-final" id="presell_cta_bottom" data-cta-id="presell_cta_bottom" href="#" aria-label="WATCH THE VIDEO NOW ▶">WATCH THE VIDEO NOW</a>
         <p class="cta-note">Unlock the "Library Protocol" and see how simple cognitive clarity can be</p>
       </div>
     </article>
