@@ -71,6 +71,17 @@
     .cta::after { content: ""; width: 0; height: 0; flex: none; margin-left: 8px; border-top: 7px solid transparent; border-bottom: 7px solid transparent; border-left: 11px solid currentColor; }
     .cta-final { min-height: 68px; font-size: 21px; }
     .cta-note { margin: 10px 0 0; color: #595959; font: 14px/1.5 Arial, Helvetica, sans-serif; }
+    .story-cta {
+      margin: 28px 0;
+      padding: 18px 16px;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .story-cta-title { margin: 0 0 12px; color: var(--ink); font-size: 20px; font-weight: 700; line-height: 1.35; }
+    .story-cta-description { margin: 0 0 14px; color: var(--text); font: 16px/1.55 Arial, Helvetica, sans-serif; }
+    .story-cta .cta { min-height: 50px; border-radius: 8px; font-size: 17px; }
     .expert-note {
       display: grid;
       grid-template-columns: 140px minmax(0, 1fr);
@@ -153,6 +164,10 @@
       article h2 { font-size: 24px; }
       .cta { font-size: 18px; }
       .cta-final { font-size: 19px; }
+      .story-cta { margin: 24px 0; padding: 16px 14px; }
+      .story-cta-title { font-size: 19px; }
+      .story-cta-description { font-size: 15px; }
+      .story-cta .cta { font-size: 16px; }
       .comments-section { margin-top: 32px; }
       .comments-section h2 { font-size: 23px; }
       .comment { grid-template-columns: 58px minmax(0, 1fr); gap: 12px; padding: 18px 0; }
@@ -196,6 +211,12 @@
       <p>Before you waste another dollar on a supplement that won’t work, consider these 5 cognitive errors that are keeping your memory locked in a cage.</p>
       <!-- Future image placement comment; this does not add visual space. -->
 
+      <div class="story-cta">
+        <p class="story-cta-title">Katie Couric Reveals Her Personal Story</p>
+        <p class="story-cta-description">Discover what she learned about memory loss and why it could change the way you think about your brain health.</p>
+        <a class="cta" id="presell_cta_middle" data-cta-id="presell_cta_middle" href="https://www.healthpressdaily.site/" aria-label="WATCH THE CNN REPORT NOW ▶">WATCH THE CNN REPORT NOW</a>
+      </div>
+
       <h2>Error #5: "My Brain Needs More Volume."</h2>
       <figure class="article-figure">
         <img src="assets/02-cognitive-overload-opt-df4a84d8f6.webp" alt="Older adult completing a crossword puzzle" width="150" height="225" loading="lazy" decoding="async">
@@ -218,11 +239,6 @@
       <figure class="article-figure">
         <img src="assets/03-olfactory-pathway-opt-76a5f6c23d.webp" alt="MRI scan highlighting the olfactory bulb" width="220" height="230" loading="lazy" decoding="async">
       </figure>
-
-      <div class="cta-block">
-        <a class="cta" id="presell_cta_middle" data-cta-id="presell_cta_middle" href="https://www.healthpressdaily.site/" aria-label="WATCH THE VIDEO NOW ▶">WATCH THE VIDEO NOW</a>
-        <p class="cta-note">See which sense is key to unlocking your memory.</p>
-      </div>
 
       <aside class="expert-note" aria-label="Expert comment">
         <img src="assets/foto-helena-voss-opt-7d276145fc.webp" alt="Portrait of Dr. Elena Vance" width="140" height="140" loading="lazy" decoding="async">
