@@ -80,6 +80,40 @@
     .article-figure figcaption { margin-top: 8px; color: var(--muted); font: 14px/1.5 Arial, Helvetica, sans-serif; }
     .discovery-list { margin: 0 0 18px; padding-left: 1.25em; }
     .discovery-list li { margin: 0 0 8px; padding-left: .15em; }
+    .comments-section {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--rule);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .comments-section h2 {
+      margin: 0 0 14px;
+      color: #17365d;
+      font: 700 25px/1.3 Georgia, "Times New Roman", serif;
+    }
+    .comments-rule { height: 1px; margin-bottom: 14px; border: 0; background: var(--rule); }
+    .comments-notice {
+      margin: 0 0 22px;
+      color: #595959;
+      font: italic 14px/1.55 Arial, Helvetica, sans-serif;
+    }
+    .comment {
+      display: grid;
+      grid-template-columns: 76px minmax(0, 1fr);
+      gap: 18px;
+      margin: 0;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .comment img {
+      display: block;
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .comment h3 { margin: 0 0 7px; color: #17365d; font: 700 17px/1.35 Arial, Helvetica, sans-serif; }
+    .comment p { margin: 0; color: var(--text); font: 16px/1.6 Georgia, "Times New Roman", serif; overflow-wrap: anywhere; }
     footer { border-top: 1px solid var(--rule); background: var(--footer); }
     .footer-inner { padding-block: 22px 26px; }
     .disclosure { margin: 0; color: #595959; font: 14px/1.6 Arial, Helvetica, sans-serif; }
@@ -94,6 +128,12 @@
       article h2 { font-size: 24px; }
       .cta { font-size: 18px; }
       .cta-final { font-size: 19px; }
+      .comments-section { margin-top: 32px; }
+      .comments-section h2 { font-size: 23px; }
+      .comment { grid-template-columns: 58px minmax(0, 1fr); gap: 12px; padding: 18px 0; }
+      .comment img { width: 58px; height: 58px; }
+      .comment h3 { font-size: 16px; }
+      .comment p { font-size: 16px; }
     }
     @media (min-width: 768px) and (max-width: 1023px) {
       h1 { font-size: 36px; }
@@ -186,6 +226,62 @@
         <a class="cta cta-final" id="presell_cta_bottom" data-cta-id="presell_cta_bottom" href="#" aria-label="WATCH THE VIDEO NOW ▶">WATCH THE VIDEO NOW</a>
         <p class="cta-note">Unlock the "Library Protocol" and see how simple cognitive clarity can be</p>
       </div>
+
+      <section class="comments-section" aria-labelledby="comments-title">
+        <h2 id="comments-title">What People Are Saying</h2>
+        <hr class="comments-rule">
+        <p class="comments-notice">Names, images and personal accounts have not been independently verified or confirmed as authorized for publication. These comments are supplied for review and should not be read as verified testimonials or medical evidence. Health-related claims require substantiation.</p>
+
+        <article class="comment">
+          <img src="images (13).jpeg" alt="Portrait photo associated with David Richardson’s comment" width="76" height="76" loading="lazy" decoding="async">
+          <div>
+            <h3>David Richardson</h3>
+            <p>“Honestly, I expected another list of expensive supplements and complicated routines. But the 'Overloaded Librarian' concept made perfect sense. I spend my entire day processing data and meetings, and I really do feel like an overheated server. The idea of using scent to 'clear the cache' instead of adding more information is counterintuitive, but neurologically it makes sense. I watched the whole video just to understand the mechanics.”</p>
+          </div>
+        </article>
+        <article class="comment">
+          <img src="images (6).jpeg" alt="Portrait photo associated with Sarah Miller’s comment" width="76" height="76" loading="lazy" decoding="async">
+          <div>
+            <h3>Sarah Miller</h3>
+            <p>“My mom started forgetting her grandkids' names two years ago, and the doctor just said 'it’s part of aging.' That frustrated me. What kept me on this page was the story about the journalist in Aspen. I have that same fear of her 'erasing' pieces of who she is. The library analogy made me tear up a little. Finally, someone is explaining that memory isn’t 'dead,' it’s 'blocked.' I need to show this to her.”</p>
+          </div>
+        </article>
+        <article class="comment">
+          <img src="images (8).jpeg" alt="Portrait photo associated with Dr. Elena Vance’s comment" width="76" height="76" loading="lazy" decoding="async">
+          <div>
+            <h3>Dr. Elena Vance</h3>
+            <p>“As a health professional, I’m skeptical of 'magic solutions.' However, the explanation about the olfactory pathway and its direct connection to the hippocampus is factually correct. The fact that the olfactory nerve bypasses the thalamus is well-documented. What impresses me here is the approach of reducing interference rather than adding more nootropics. The logic of the '60-Second Reset' is elegant and testable. Worth watching for anyone who wants to understand the biology behind the brain fog.”</p>
+          </div>
+        </article>
+        <article class="comment">
+          <img src="images (14).jpeg" alt="Portrait photo associated with Mike Thompson’s comment" width="76" height="76" loading="lazy" decoding="async">
+          <div>
+            <h3>Mike Thompson</h3>
+            <p>“I’ve taken Lion’s Mane, Ginkgo Biloba, and every kind of omega-3. Nothing changed my brain fog. What made me click was the line: 'Stop forcing your brain to work harder.' I was exhausted from trying to 'train' my memory. The idea that the problem is the accumulation of debris and not a lack of strength is a fresh perspective. I haven’t bought anything yet, but the VSL seems to have a solid scientific basis on the mechanism, not just empty marketing.”</p>
+          </div>
+        </article>
+        <article class="comment">
+          <img src="images (15).jpeg" alt="Portrait photo associated with James Henderson’s comment" width="76" height="76" loading="lazy" decoding="async">
+          <div>
+            <h3>James Henderson</h3>
+            <p>“I’m a university professor and I take my cognitive abilities seriously. The 'Library' metaphor is brilliant. I’ve always wondered why memory fails selectively. The explanation that acetylcholine is the 'librarian' who can’t access the books because the shelves are blocked by environmental interference is a very intelligent way to explain neurochemistry without being overly technical. The mention of the Katie Couric story gave it a touch of reality.”</p>
+          </div>
+        </article>
+        <article class="comment">
+          <img src="images (9).jpeg" alt="Portrait photo associated with Patricia Lewis’s comment" width="76" height="76" loading="lazy" decoding="async">
+          <div>
+            <h3>Patricia Lewis</h3>
+            <p>“I lost my husband to Alzheimer’s five years ago. I spent years watching him disappear. What touched me was the line: 'Your brain isn’t empty; it’s overflowing.' I always blamed myself for forgetting small things, thinking I was getting 'dumb.' Knowing that it’s a matter of overload and interference rather than a defect gave me relief. The approach of using a scent I already know (Vicks) seems so simple I almost doubted it. But the logic of the neural pathway convinced me to watch.”</p>
+          </div>
+        </article>
+        <article class="comment">
+          <img src="images.jpeg" alt="Portrait photo associated with Robert Klein’s comment" width="76" height="76" loading="lazy" decoding="async">
+          <div>
+            <h3>Robert Klein</h3>
+            <p>“I work in tech and live by 'updates.' The analogy of 'your brain is waiting for the right update' resonated with me. It’s not about the hardware (neurons), it’s about the processing environment. The idea that we are operating in a world of 'information abundance' with a system designed for 'scarcity' is a precise analysis of our generation. The 60-second ritual seems like a quick and efficient 'patch.' I’ll test it and update you.”</p>
+          </div>
+        </article>
+      </section>
     </article>
   </main>
 
